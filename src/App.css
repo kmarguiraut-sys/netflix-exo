@@ -1,0 +1,26 @@
+.app {
+  min-height: 100vh;
+  background-color: #000;
+  color: white;
+  padding: 24px 0 24px 24px;
+}
+
+.header {
+  margin-bottom: 28px;
+}
+
+.header img {
+  width: 180px;
+  height: auto;
+  display: block;
+}
+
+.body {
+  margin-bottom: 24px;
+}
+
+.body h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #fff;
+}
