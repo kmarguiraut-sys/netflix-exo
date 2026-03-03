@@ -7,7 +7,7 @@ import Section from "./components/Section";
 function App() {
   return (
     <>
-      <main className="app">
+      <div className="app">
         <Header />
 
         {movies_netflix.map((props) => (
@@ -17,7 +17,7 @@ function App() {
             images={props.images}
           />
         ))}
-      </main>
+      </div>
     </>
   );
 }
